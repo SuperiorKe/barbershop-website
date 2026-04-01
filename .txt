@@ -1,0 +1,13 @@
+Create a frontend for a barbershop website using react and typescript.
+
+
+using github tool @create_pull_request, create a pull request for this repo: https://github.com/ALX-Aws-WEDNESDAY
+
+using all the relevant github mcp server tools: 
+1. create a remote repo and commit and push
+2. create two branches main and dev
+3. allow one person to accept merge 
+4. automate testing in ci/cd pipeline
+5. deny direct push to the main branch
+6. create readme.md
+7. Use opensaurce project best practice
